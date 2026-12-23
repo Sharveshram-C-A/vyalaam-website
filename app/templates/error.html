@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}{{ status_code }} — {{ heading }} | {{ company.name }}{% endblock %}
+
+{% block content %}
+<section class="error-section">
+  <div class="container">
+    <div class="error-inner">
+      <p class="eyebrow eyebrow-light">HTTP {{ status_code }}</p>
+      <h1 class="error-title">{{ heading }}</h1>
+      <p class="error-copy">{{ detail }}</p>
+      <a class="btn btn-primary" href="{{ url_for('home') }}">Return to homepage</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
