@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Vyalaam</title>
+  <meta name="description" content="Contact Vyalaam to discuss website development, custom applications, business digital solutions, automation, AI, or quantum research partnerships.">
+  <meta name="theme-color" content="#0c1013">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Vyalaam home">
+        <img src="images/vyalaam-logo.webp" alt="" class="brand-mark" width="36" height="36" decoding="async">
+        <span class="brand-wordmark">VYALAAM</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm header-cta is-active-cta" href="contact.html" aria-current="page">Contact</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation menu" data-menu-toggle>
+          <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+          <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden data-mobile-nav>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="solutions.html">Solutions</a></li>
+          <li><a href="research.html">Quantum &amp; R&amp;D</a></li>
+          <li><a href="leadership.html">Leadership</a></li>
+          <li><a class="btn btn-primary btn-block" href="contact.html" aria-current="page">Contact &amp; Inquiries</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <p class="eyebrow eyebrow-gold">Partner With Vyalaam</p>
+        <h1 class="page-hero-title" id="page-title">Start a project or research conversation</h1>
+        <p class="page-hero-lead">Share what you are building, automating, or improving. We review every inquiry carefully and reply with clear next steps.</p>
+      </div>
+    </section>
+
+    <section class="section section-surface" aria-labelledby="inquiry-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p class="section-index">Engagement Channels</p>
+            <h2 class="section-title" id="inquiry-heading">How we can help</h2>
+            <p class="contact-lead">Whether you need a production web platform, an internal workflow system, AI automation, or want to explore research collaboration, share a concise brief using the form.</p>
+
+            <dl class="contact-details">
+              <div class="contact-detail-row">
+                <dt>Location</dt>
+                <dd>Chennai, Tamil Nadu, India</dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Project Delivery</dt>
+                <dd>Websites, custom web &amp; mobile applications, booking &amp; ordering platforms, CRM &amp; payment integrations</dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Automation &amp; Maintenance</dt>
+                <dd>Workflow automation, AI integration, debugging, security improvements, and system upgrades</dd>
+              </div>
+              <div class="contact-detail-row">
+                <dt>Research Partnerships</dt>
+                <dd>Academic collaborations, prototyping, and long-term quantum technology discussions</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="contact-form-panel">
+            <div class="form-status form-status-success" id="inquiry-success" hidden role="status" aria-live="polite" tabindex="-1">
+              <div class="form-status-header">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <h3>Inquiry submitted</h3>
+              </div>
+              <p id="inquiry-success-message">Thank you for reaching out to Vyalaam. We have received your inquiry.</p>
+              <button type="button" class="btn btn-outline-dark btn-sm" id="inquiry-reset-btn">Send another inquiry</button>
+            </div>
+
+            <form id="inquiry-form" class="inquiry-form" novalidate>
+              <div class="form-alert" id="form-error-banner" hidden role="alert" aria-live="assertive"></div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="full_name">Full name <span class="req" aria-hidden="true">*</span></label>
+                  <input type="text" id="full_name" name="full_name" required minlength="2" maxlength="100" autocomplete="name" placeholder="Your name" aria-describedby="error-full_name">
+                  <p class="field-error" id="error-full_name" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" required maxlength="160" autocomplete="email" placeholder="you@organization.com" aria-describedby="error-email">
+                  <p class="field-error" id="error-email" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="organization">Organization <span class="optional">(optional)</span></label>
+                  <input type="text" id="organization" name="organization" maxlength="120" autocomplete="organization" placeholder="Company or institution" aria-describedby="error-organization">
+                  <p class="field-error" id="error-organization" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="service">Service area <span class="req" aria-hidden="true">*</span></label>
+                  <select id="service" name="service" required aria-describedby="error-service">
+                    <option value="">Select a capability</option>
+                    <option value="website-development">01 — Website Development</option>
+                    <option value="business-digital-solutions">02 — Business Digital Solutions</option>
+                    <option value="application-development">03 — Application Development</option>
+                    <option value="automation-ai-solutions">04 — Automation &amp; AI Solutions</option>
+                    <option value="software-maintenance">05 — Software Maintenance &amp; Enhancement</option>
+                    <option value="quantum-rd">06 — Quantum Technology &amp; Advanced R&amp;D</option>
+                    <option value="general-inquiry">General Inquiry / Partnership</option>
+                  </select>
+                  <p class="field-error" id="error-service" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <div class="label-row">
+                  <label for="message">Project details <span class="req" aria-hidden="true">*</span></label>
+                  <span class="char-count" id="message-count" aria-live="off">0 / 2000</span>
+                </div>
+                <textarea id="message" name="message" rows="5" required minlength="20" maxlength="2000" placeholder="Briefly describe your objectives, current systems, or timeline." aria-describedby="error-message"></textarea>
+                <p class="field-error" id="error-message" role="alert"></p>
+              </div>
+
+              <div class="hp-field" aria-hidden="true">
+                <label for="website">Website</label>
+                <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn btn-primary btn-submit" id="inquiry-submit-btn">
+                  <span class="btn-spinner" aria-hidden="true"></span>
+                  <span class="btn-label">Submit inquiry</span>
+                </button>
+                <p class="form-note">Fields marked with * are required. Inquiries are stored in Supabase.</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="brand footer-brand" href="index.html">
+            <img src="images/vyalaam-logo.webp" alt="" class="brand-mark" width="34" height="34" loading="lazy" decoding="async">
+            <span class="brand-wordmark">VYALAAM</span>
+          </a>
+          <p class="footer-statement">From everyday business solutions to tomorrow's advanced technologies.</p>
+          <p class="footer-meta">Chennai, Tamil Nadu, India</p>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Platform</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Vision</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="research.html">Quantum &amp; R&amp;D</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Services</h2>
+          <ul class="footer-links">
+            <li><a href="service.html?slug=website-development">Website Development</a></li>
+            <li><a href="service.html?slug=business-digital-solutions">Business Digital Solutions</a></li>
+            <li><a href="service.html?slug=application-development">Application Development</a></li>
+            <li><a href="service.html?slug=automation-ai-solutions">Automation &amp; AI</a></li>
+            <li><a href="service.html?slug=software-maintenance">Maintenance &amp; Enhancement</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-heading">Partner With Us</h2>
+          <p class="footer-contact-note">Discuss a software project, workflow automation engagement, or long-term research collaboration.</p>
+          <a class="text-link text-link-gold" href="contact.html">
+            Go to contact page
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span data-current-year>2026</span> Vyalaam. All rights reserved.</p>
+        <p class="footer-pillars">INNOVATE / DEVELOP / AUTOMATE / EVOLVE</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
